@@ -10,3 +10,6 @@ spec:
     - port: 1111
       targetPort: 80
       nodePort: 32767
+
+#Refer below cloudwithvarjosh for clear info abt svcs
+#https://github.com/CloudWithVarJosh/CKA-Certification-Course-2025/blob/main/Day%2012/README.md
